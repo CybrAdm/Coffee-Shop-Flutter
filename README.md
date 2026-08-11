@@ -90,7 +90,7 @@ flutter run
 
 ## 7. Acknowledgments
 
-Special thanks to **Robotech Student Activity – Faculty of Computer and Information Sciences (FCIS), Ain Shams University** for teaching us Flutter during the **Summer Training '26** 🚀
+Special thanks to **Robotech Student Activity – Faculty of Computer and Information Sciences (FCIS), Ain Shams University** for teaching us Flutter during the **Summer Training '26**
 
 ---
 
