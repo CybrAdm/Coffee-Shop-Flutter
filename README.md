@@ -1,99 +1,62 @@
-# Nirvana Coffee Shop App
+# Nirvana Coffee Shop
 
-A Flutter mobile application built by implementing the **Nirvana Coffee Shop** UI/UX design from Figma into a fully functional Flutter app.
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Figma](https://img.shields.io/badge/Design-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
-🔗 **Figma Design:** [Nirvana Coffee Shop App](https://www.figma.com/design/u5m05mzMKUEVbeqJQqd3YH/Nirvana-Coffee-Shop--App)
+A coffee shop app interface built in Flutter from a [Figma design](https://www.figma.com/design/u5m05mzMKUEVbeqJQqd3YH/Nirvana-Coffee-Shop--App). The focus is on turning a design file into clean, working screens.
 
----
+<p align="center">
+  <img src="docs/splash.png" width="250" alt="Splash screen" />
+  <img src="docs/login.png" width="250" alt="Login screen" />
+  <img src="docs/home.png" width="250" alt="Home screen" />
+</p>
 
-## 1. Project Overview
+## Screens
 
-This project is a pixel-perfect Flutter implementation of the Nirvana Coffee Shop Figma design. It covers the simple user journey — from the splash screen and authentication flow to browsing the menu — while translating the design system (colors, typography, spacing, and components) into clean, reusable Flutter widgets.
+- **Splash:** branded intro that moves to login after three seconds
+- **Login:** email and password form that checks for empty fields
+- **Home:** search bar, promo banner, category chips, product grid, and bottom navigation
 
----
+This is a UI project. Sign-in, search, and ordering are not connected to a backend.
 
-## 2. Features
+## Design tokens
 
-- **Splash Screen** — animated app intro with logo and brand color.
-- **Onboarding** — introduces the app and its key features to first-time users.
-- **Authentication** — Login and Sign Up screens with email/password fields and Google sign-in option.
-- **Home / Menu** — browse coffee categories and items with images and prices.
+| Element | Value |
+|---|---|
+| Primary | `#C67C4E` |
+| Background | `#F9F2ED` |
+| Input fill | `#FCF0EB` |
+| Typeface | Sora |
 
-> Screens are implemented progressively — check the [Project Structure](#4-project-structure) section for what's currently built.
+## Getting started
 
----
-
-## 3. Design System
-
-Matching the Figma file's design tokens:
-
-| Element         | Value                          |
-|------------------|--------------------------------|
-| Primary Color    | `#C67C4E` (warm brown/coffee)  |
-| Background       | `#F9F2ED` (soft cream)         |
-| Accent Fill      | `#FCF0EB`                      |
-| Typography       | Bold headings, rounded buttons |
-| Components       | Rounded containers, pill-shaped inputs & buttons |
-
----
-
-## 4. Project Structure
-
-```
-lib/
-├── main.dart
-├── assest/
-│   ├── images/
-│   │   ├── banner.png
-│   │   ├── caffeLatte.png
-│   │   ├── caffeMocha.png
-│   │   ├── cappucino.png
-│   │   ├── flatWhite.png
-│   │   ├── logo.png
-│   │   └── google_ic.png
-
-|   ├── fonts/
-│   │   ├── Archivo_Black
-│   │   └── Sora
-│   └── screens/
-│       ├── splashScreen.dart
-│       ├── login.dart
-│       └── home.dart
-```
-
----
-
-## 5. Getting Started
-
-### Prerequisites
-- [Flutter SDK](https://flutter.dev/docs/get-started/install) installed
-- A code editor (VS Code / Android Studio)
-
-### Installation
+**You need:** the [Flutter SDK](https://docs.flutter.dev/get-started/install) with Dart 3.12 or later.
 
 ```bash
-git clone <repository-url>
-cd <project-folder>
+git clone https://github.com/CybrAdm/Coffee-Shop-Flutter.git
+cd Coffee-Shop-Flutter
 flutter pub get
 flutter run
 ```
 
----
+The app is shown inside an iPhone 13 frame, using the `device_frame` package.
 
-## 6. Tech Stack
+## Project structure
 
-- **Flutter** & **Dart**
-- Material widgets (`Scaffold`, `TextField`, `ElevatedButton`, etc.)
-- Custom theming based on the Figma design system
+```
+lib/
+├── main.dart
+└── assest/
+    ├── screens/     # splashScreen, login, home
+    ├── images/
+    └── fonts/
+```
 
----
+## Acknowledgements
 
-## 7. Acknowledgments
+Built during the **RoboTech FCIS Flutter Summer Training '26** at the Faculty of Computer and Information Sciences, Ain Shams University.
 
-Special thanks to **Robotech Student Activity – Faculty of Computer and Information Sciences (FCIS), Ain Shams University** for teaching us Flutter during the **Summer Training '26**
+## Author
 
----
-
-## 8. License
-
-This project is created for educational purposes as part of a Flutter Summer Training mini project.
+**Adam Ahmed Abdelbaset** · [GitHub](https://github.com/CybrAdm) · [LinkedIn](https://linkedin.com/in/adamahmed6)
